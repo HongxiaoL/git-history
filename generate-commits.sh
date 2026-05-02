@@ -1,7 +1,7 @@
 #!/bin/bash
 
-START="2020-01-01"
-END="2026-05-01"
+START="2026-05-02"
+END="2026-11-09"
 
 current="$START"
 
